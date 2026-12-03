@@ -1,0 +1,6 @@
+{
+  "name": "Rayan: Four Days Beneath the Earth",
+  "description": "An interactive watercolor documentary chronicling the four-day rescue effort for five-year-old Rayan Oram in Ighran, northern Morocco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
